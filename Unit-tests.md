@@ -1,4 +1,7 @@
 Unit tests are a way to make sure your code is correct. Python has a built-in unittest framwork. Some commonly used API include pytest, hypothesis, mock, etc.
+
+Greate resource for pytest: [Tutorial pytest](https://blog.daftcode.pl/the-cleaning-hand-of-pytest-28f434f4b684)
+
 ## Execution tests
 
 Source: https://ericmjl.github.io/essays-on-data-science/software-skills/testing 
